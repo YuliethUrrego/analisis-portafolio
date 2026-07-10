@@ -1,0 +1,36 @@
+# ── Guía de sustentación personal (no es parte del entregable) ──
+docs/guia_sustentacion.md
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Entornos virtuales ──
+.venv/
+venv/
+env/
+ENV/
+
+# ── Jupyter ──
+# Los checkpoints son archivos temporales de Jupyter; no son el notebook real.
+# El notebook_analisis.ipynb SE incluye con sus salidas ejecutadas (no lo ignoramos).
+.ipynb_checkpoints/
+
+# ── Figuras temporales de prueba ──
+docs/_test*.png
+
+# ── Sistema operativo ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.code-workspace
+.cursor/
